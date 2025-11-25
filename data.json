@@ -598,5 +598,34 @@
       "frontend",
       "design system"
     ]
+  },
+
+  {
+    "nome": "Delphi",
+    "descricao": "Linguagem baseada em Object Pascal e ambiente de desenvolvimento rápido (RAD), amplamente utilizada para criação de sistemas corporativos e aplicações desktop e mobile.",
+    "data_criacao": "1995",
+    "link": "https://www.embarcadero.com/products/delphi",
+    "tags": [
+      "object pascal",
+      "rad",
+      "desktop",
+      "backend",
+      "mobile"
+    ]
+  },
+
+{
+    "nome": "Lazarus",
+    "descricao": "IDE e linguagem baseada no Free Pascal, compatível com Delphi, voltada para desenvolvimento multiplataforma de aplicações de alto desempenho.",
+    "data_criacao": "1999",
+    "link": "https://www.lazarus-ide.org/",
+    "tags": [
+      "free pascal",
+      "open source",
+      "multiplataforma",
+      "desktop",
+      "rad"
+    ]
   }
+
 ]
